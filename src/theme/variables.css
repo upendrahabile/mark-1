@@ -1,0 +1,31 @@
+.app-container {
+  max-width: 540px;
+  margin: 0 auto;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.counter-value {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 12px 0 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.input-item {
+  --border-radius: 8px;
+}
+
+.submitted-box {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--ion-color-light);
+  word-break: break-word;
+}
